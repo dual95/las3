@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nombre": "Camiseta Básica",
+    "descripcion": "Camiseta de algodón 100% de alta calidad, perfecta para el día a día",
+    "precio": 15.99,
+    "talla": ["S", "M", "L", "XL"],
+    "color": ["Blanco", "Negro", "Gris"],
+    "imagen": "camiseta-basica.jpg",
+    "stock": true
+  },
+  {
+    "id": 2,
+    "nombre": "Sudadera con Capucha",
+    "descripcion": "Sudadera cómoda y abrigada, ideal para el invierno",
+    "precio": 35.99,
+    "talla": ["M", "L", "XL"],
+    "color": ["Negro", "Azul marino"],
+    "imagen": "sudadera-capucha.jpg",
+    "stock": true
+  },
+  {
+    "id": 3,
+    "nombre": "Pantalón Deportivo",
+    "descripcion": "Pantalón ligero y transpirable para tus entrenamientos",
+    "precio": 28.50,
+    "talla": ["S", "M", "L"],
+    "color": ["Negro", "Gris oscuro"],
+    "imagen": "pantalon-deportivo.jpg",
+    "stock": false
+  },
+  {
+    "id": 4,
+    "nombre": "Chaqueta Vaquera",
+    "descripcion": "Chaqueta de mezclilla clásica, nunca pasa de moda",
+    "precio": 45.00,
+    "talla": ["S", "M", "L", "XL"],
+    "color": ["Azul claro", "Azul oscuro"],
+    "imagen": "chaqueta-vaquera.jpg",
+    "stock": true
+  },
+  {
+    "id": 5,
+    "nombre": "Zapatillas Deportivas",
+    "descripcion": "Zapatillas cómodas con excelente amortiguación",
+    "precio": 55.99,
+    "talla": ["38", "39", "40", "41", "42", "43"],
+    "color": ["Blanco", "Negro", "Gris"],
+    "imagen": "zapatillas-deportivas.jpg",
+    "stock": true
+  },
+  {
+    "id": 6,
+    "nombre": "Gorra Snapback",
+    "descripcion": "Gorra ajustable con diseño moderno",
+    "precio": 18.99,
+    "talla": ["Única"],
+    "color": ["Negro", "Blanco", "Rojo"],
+    "imagen": "gorra-snapback.jpg",
+    "stock": true
+  }
+]
